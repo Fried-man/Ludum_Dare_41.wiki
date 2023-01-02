@@ -1,0 +1,15 @@
+- Help
+- Get
+    - Date
+    - Info about me
+- Kill
+    - Self 
+    - %Name%
+- Change
+    - Religion
+    - Name
+- Buy
+- Go to
+    - Store
+    - Graveyard
+- cls

@@ -1,0 +1,10 @@
+- Program
+    - Get base game down
+        - Initial stats
+        - Year by year
+        - Final highscore
+- Sounds
+    - Typing noise
+- Story
+    - Write random scenarios
+    - Add goal storylines?
